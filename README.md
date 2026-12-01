@@ -28,6 +28,7 @@
 - 🔌 I connect CRMs, telephony (**Twilio, Telnyx, Asterisk**) and **AWS** (Lambda, SQS, RDS) into systems that hold up in production
 - 🧠 Now shifting from writing code to **designing systems**: distributed systems, scalability patterns and architecture trade-offs
 - 📦 I publish open-source developer tools on **npm** and the **VS Code Marketplace**
+- 🌱 Latest: **[You Build It](https://github.com/Orace227/you-build-it)**, an AI mentor team that teaches you to ship software instead of writing it for you
 - 🎓 Diploma in Computer Engineering, RC Technical Institute (2021–2024)
 - 📫 Reach me at **prajapati.bhavin227@gmail.com**
 
@@ -47,6 +48,7 @@
 | Project | What it is | Links |
 | --- | --- | --- |
 | **[Callease.ai](https://callease.ai/)** | AI calling platform that handles customer support, sales and automated call responses for Australian businesses | [Website](https://callease.ai/) |
+| **[You Build It](https://github.com/Orace227/you-build-it)** 🆕 | 12 senior engineer mentors for your AI coding agent. They review your work, ask the hard questions and teach how real companies ship software, but never write it for you. Works with Claude Code, Codex, Copilot, Cursor and Gemini CLI | [Source](https://github.com/Orace227/you-build-it) · `npx skills add Orace227/you-build-it` |
 | **[LogVeil](https://github.com/Orace227/logveil)** | Privacy-first logging library that masks PII and PHI before logs are written, with a drop-in Winston integration and a zero-dependency core | [Website](https://logveil.vercel.app) · [npm](https://www.npmjs.com/package/logveil) · [Source](https://github.com/Orace227/logveil) |
 | **[React Season Effects](https://github.com/Orace227/react-season-effects)** | Canvas-based seasonal effects (snowfall, autumn leaves) for React and Next.js. SSR-safe, fully typed, zero-dependency | [Demo](https://react-season-effects-main.vercel.app/) · [Source](https://github.com/Orace227/react-season-effects) |
 | **[Typelytics](https://github.com/Orace227/Typelytics)** | VS Code extension that tracks your typing patterns with an analytics dashboard. 380+ downloads, 5-star rating | [Marketplace](https://marketplace.visualstudio.com/items?itemName=orace227.typelytics) · [Source](https://github.com/Orace227/Typelytics) |
