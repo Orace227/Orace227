@@ -1,147 +1,146 @@
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Orace227&label=Profile%20views&color=0e75b6&style=flat" alt="Orace227" />
-  <img alt="Stars" src="https://img.shields.io/github/stars/Orace227?style=flat&labelColor=343b41"/>
+  <img src="https://komarev.com/ghpvc/?username=Orace227&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/Orace227?style=flat&labelColor=343b41" alt="Stars" />
 </p>
 
-# <div align="center"> 👨‍🎓 Hello! I am [Orace227](https://your-website-link.com) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" height="25px"> </div>
+<h1 align="center">Hi, I'm <a href="https://bhavin-p.vercel.app">Bhavin Prajapati</a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" height="28px" /></h1>
 
-<h3 align="center">A Passionate Developer and Software Engineer Enthusiast</h3>
+<h3 align="center">Fullstack Developer · System Design & Software Architecture</h3>
+
+<p align="center">Building AI-powered products from Ahmedabad, India 🇮🇳</p>
+
+<p align="center">
+  <a href="https://bhavin-p.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://bhavin-p.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-0e75b6?style=for-the-badge" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/prajapati-bhavin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/bhavin227"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:prajapati.bhavin227@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+## 🧑‍💻 About Me
+
+<img align="right" alt="Coding" width="300" src="coding-gif-1-unscreen.gif" />
+
+- 💼 Fullstack developer with **3+ years** of experience shipping AI-powered products
+- 📞 Currently building **[Callease.ai](https://callease.ai/)**, an AI calling platform, at **Kotech Solutions**
+- 🔌 I connect CRMs, telephony (**Twilio, Telnyx, Asterisk**) and **AWS** (Lambda, SQS, RDS) into systems that hold up in production
+- 🧠 Now shifting from writing code to **designing systems**: distributed systems, scalability patterns and architecture trade-offs
+- 📦 I publish open-source developer tools on **npm** and the **VS Code Marketplace**
+- 🎓 Diploma in Computer Engineering, RC Technical Institute (2021–2024)
+- 📫 Reach me at **prajapati.bhavin227@gmail.com**
+
+<br clear="right" />
+
+## 💼 Experience
+
+- **Fullstack Developer @ [Kotech Solutions](https://kotechsolutions.com.au/)** · _Nov 2024 – Present_<br />
+  Building Callease.ai: the telephony layer (Twilio, Telnyx, Asterisk, custom SIP trunking), serverless event-driven services on AWS Lambda, SQS and RDS, and integrations with client CRMs (Microsoft Dynamics 365, Zoho CRM, ServiceM8).
+- **Fullstack Developer @ [Commerciax](https://commerciax.com/)** · _Jun 2024 – Dec 2024_<br />
+  Built features end to end for Neweb.ai, an AI website builder, and helped take it from idea to a working product.
+- **Fullstack Developer @ Vulfosec** · _Sep 2023 – Feb 2024_<br />
+  Led a 7-member team building a bug bounty platform for security researchers and companies. Before that, built a MERN travel CMS as a freelancer and started as a React intern.
+
+## 🚀 Featured Projects
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **[Callease.ai](https://callease.ai/)** | AI calling platform that handles customer support, sales and automated call responses for Australian businesses | [Website](https://callease.ai/) |
+| **[LogVeil](https://github.com/Orace227/logveil)** | Privacy-first logging library that masks PII and PHI before logs are written, with a drop-in Winston integration and a zero-dependency core | [Website](https://logveil.vercel.app) · [npm](https://www.npmjs.com/package/logveil) · [Source](https://github.com/Orace227/logveil) |
+| **[React Season Effects](https://github.com/Orace227/react-season-effects)** | Canvas-based seasonal effects (snowfall, autumn leaves) for React and Next.js. SSR-safe, fully typed, zero-dependency | [Demo](https://react-season-effects-main.vercel.app/) · [Source](https://github.com/Orace227/react-season-effects) |
+| **[Typelytics](https://github.com/Orace227/Typelytics)** | VS Code extension that tracks your typing patterns with an analytics dashboard. 380+ downloads, 5-star rating | [Marketplace](https://marketplace.visualstudio.com/items?itemName=orace227.typelytics) · [Source](https://github.com/Orace227/Typelytics) |
+| **[Neweb.ai](https://neweb.ai/)** | AI website builder that creates professional websites in minutes, no code required | [Website](https://neweb.ai/) |
+
+👉 More on my **[portfolio](https://bhavin-p.vercel.app)**
+
+## 🛠️ Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs,tailwind,mongodb,aws,git,github,vscode&perline=12)](https://skillicons.dev)
+
+- **Architecture & Backend:** System Design · Event-Driven Architecture · Serverless · REST APIs · WebSockets · Node.js · Express.js
+- **Languages:** TypeScript · JavaScript
+- **Frontend:** React.js · Next.js · Tailwind CSS · Shadcn UI · Payload CMS
+- **Cloud & Databases:** AWS Lambda · AWS SQS · AWS RDS · MongoDB
+- **Telephony & Messaging:** Twilio · Telnyx · Asterisk · SIP Trunking · SMS Broadcast
+- **CRMs & Integrations:** Microsoft Dynamics 365 · Zoho CRM · ServiceM8 · Stripe · Google Maps API · Google Workspace APIs · Google Apps Script
+
+## 🏆 Hackathons
+
+- **Noble University Hackathon** (Jan 2025): a platform connecting skilled workers (plumbers, electricians, carpenters) with freelance jobs
+- **Odoo Hackathon** (Jun 2024): a furniture rental app
+- **SSIP Hackathon** (Nov 2023): an inventory management system with Employee, Manager and Shopkeeper panels
+- **NASA Space Apps Challenge** (Oct 2023): a research paper on habitable worlds
+
+## ⚙️ My Setup
+
+<details>
+<summary><b>🎨 VS Code Profile</b></summary>
+
 <br />
 
-#### _Welcome To My GitHub Profile._ 
-
-## 🧑‍💻 About Me:
-
-<img align="right" alt="coder" width="300" height="240" src="https://github.com/Orace227/Orace227/blob/main/coding-gif-1-unscreen.gif" />
-
-- 🎓 Computer Science **Student** passionate about **Software Development**
-- 🌏 Open Source Contributor from **INDIA** 🌍
-- ⭐ I’m currently working on my **Personal** and **Professional** growth
-- 🤝 I’m looking to collaborate with **Open Source Enthusiasts** and **Developers**
-- 🚀 **Projects** are available at 
-  [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/Orace227)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat-square&logo=firefox&logoColor=#FF7139)](https://bhavin.team.glitchastra.com)
-
-<h2><img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="90px"> Connect with me:</h2>
-<div id="badges">
-  <a href="https://github.com/Orace227">
-    <img src="https://img.shields.io/badge/Github-013243?style=for-the-badge&logo=Github&logoColor=white" alt="Github Badge"/>
-  </a>
-  <a href="https://www.linkedin.com/in/bhavin-prajapati-b8476b275/">
-    <img src="https://img.shields.io/badge/Linkedin-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin Badge"/>
-  </a>
-</div>
-
-
-## My VS Code Profile
-
-🎨 **Visual Studio Code Setup**
-
-You can download my custom **VS Code Profile** by clicking the link below:
-
 <a href="https://gist.github.com/Orace227/188dccee889b933089bb014d688b5f88">
-  <img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="VS Code Profile" width="150" />
+  <img src="https://code.visualstudio.com/assets/images/code-stable.png" alt="VS Code Profile" width="80" />
 </a>
 
-👉 **[Download My VS Code Profile](https://gist.github.com/Orace227/188dccee889b933089bb014d688b5f88)**
+Grab my custom VS Code profile: **[Download from Gist](https://gist.github.com/Orace227/188dccee889b933089bb014d688b5f88)**. Try it out and make it your own ✨
 
-Feel free to try it out and make it your own! ✨
+</details>
 
+<details>
+<summary><b>💻 PowerShell Terminal Profile (Windows)</b></summary>
 
+<br />
 
-# 🎨 My Custom Terminal Profile for Windows
+A PowerShell setup with Git integration, custom functions and styling.
 
-A beautiful, functional PowerShell terminal setup with enhanced productivity features and custom styling.
+**1. Install the required module** (PowerShell as Administrator):
 
-## 🚀 Quick Setup
-
-### Step 1: Install Required Modules
-Open PowerShell as Administrator and run:
 ```powershell
-# Install Posh-Git for Git integration
+# Posh-Git for Git integration
 Install-Module posh-git -Scope CurrentUser -Force
 ```
 
-### Step 2: Download the Profile
-1. Download the PowerShell profile from this gist: 
-   👉 **[Download Profile](https://gist.github.com/Orace227/e6973c8e055c5448360935b248dcdf9b)**
+**2. Download the profile** from **[this Gist](https://gist.github.com/Orace227/e6973c8e055c5448360935b248dcdf9b)** and save it as `Microsoft.PowerShell_profile.ps1`.
 
-2. Save it as `Microsoft.PowerShell_profile.ps1`
+**3. Install it:**
 
-### Step 3: Set Up the Profile
 ```powershell
-# Create PowerShell profile directory if it doesn't exist
+# Create the PowerShell profile file if it doesn't exist
 if (!(Test-Path -Path $PROFILE)) {
     New-Item -ItemType File -Path $PROFILE -Force
 }
 
-# Copy the downloaded profile content to your PowerShell profile
-# Replace the path below with where you downloaded the file
+# Copy the downloaded profile over it (replace the path with where you saved it)
 Copy-Item "path\to\downloaded\Microsoft.PowerShell_profile.ps1" $PROFILE -Force
 ```
 
-### Step 4: Restart Terminal
-Close and reopen Windows Terminal to see the changes.
+**4. Restart** Windows Terminal to see the changes.
 
-## 🔧 Configuration Details
+**What's included**
 
-### Custom Functions Included
+- `dev`: runs `npm run dev` to start your dev server
+- Git branch and color-coded status in the prompt
 
-#### `dev` Function
-Quickly start your development server:
+**Add your own aliases** with `notepad $PROFILE`:
+
 ```powershell
-dev  # Runs 'npm run dev'
-```
-
-### Git Integration
-- Enhanced Git status in prompt
-- Git branch information
-- Color-coded Git status indicators
-```
-
-### Adding Custom Aliases
-Edit your profile to add more aliases:
-```powershell
-# Open profile for editing
-notepad $PROFILE
-
-# Add custom aliases like:
 function ll { Get-ChildItem -Force }
 function la { Get-ChildItem -Force -Hidden }
 function .. { Set-Location .. }
 ```
 
+</details>
 
+## 📊 GitHub Stats
 
-## 💻 Technical Skills:
-[![My Skills](https://skillicons.dev/icons?i=mongodb,expressjs,react,nodejs,javascript,git,github,nextjs,kafka,redis,typescript,html,css&perline=7)](https://skillicons.dev)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Orace227&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Orace227&theme=dark&layout=compact&hide_border=true" alt="Top languages" />
+</p>
 
-## 👤 Soft Skills:
-<div id="badges">
-  <a><img src="https://img.shields.io/badge/Communication-yellow?style=for-the-badge&logoColor=white" alt="Communication"/></a>
-  <a><img src="https://img.shields.io/badge/Time Management-470137?style=for-the-badge&logoColor=white" alt="Time Management"/></a>
-  <a><img src="https://img.shields.io/badge/Problem Solving-E10098?style=for-the-badge&logoColor=white" alt="Problem Solving"/></a>
-  <a><img src="https://img.shields.io/badge/Decision Making-FE7A16?style=for-the-badge&logoColor=white" alt="Decision Making"/></a>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Orace227&theme=dark&hide_border=true" alt="GitHub streak" />
+</p>
 
-## 📅 Databases:
-[![My Skills](https://skillicons.dev/icons?i=mongodb&perline=8)](https://skillicons.dev)
-
-## ⚙️ Tools:
-[![My Skills](https://skillicons.dev/icons?i=git,github,vscode&perline=8)](https://skillicons.dev)
-
-## 💻 Software Applications:
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Canva](https://img.shields.io/badge/figma-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-<br />
-
-## 📊 _GitHub Stats:_
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=Orace227&show_icons=true&theme=dark)
-<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Orace227&theme=dark&hide_border=false"> 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Orace227&theme=dark&hide_border=false&include_all_commits=&count_private=false&layout=compact">
-</div>
-
-### <div align="center">Thank You For Visiting My Profile! ❤️</div>
+<h3 align="center">Thanks for visiting! ❤️</h3>
